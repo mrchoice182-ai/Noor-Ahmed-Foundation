@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noor Ahmed Foundation</title>
+<style>
+:root{--bg1:#0f241f;--bg2:#061916;--gold:#d4af37;--aqua:#00e5d0;--card:rgba(255,255,255,0.04);}
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:#fff;}
+.hidden{display:none;}
+header{text-align:center;padding:28px 14px 12px;background:linear-gradient(90deg,#022620,#064d3e);}
+header h1{color:var(--gold);margin:0;font-size:28px;}
+header p{color:var(--aqua);margin:5px 0 0;}
+.slideshow-container{max-width:980px;margin:20px auto;position:relative;border-radius:12px;overflow:hidden;background:rgba(255,255,255,0.05);}
+.slide{display:none;}
+.slide img{width:100%;height:420px;object-fit:cover;}
+.prev,.next{cursor:pointer;position:absolute;top:50%;width:auto;margin-top:-22px;padding:12px;color:white;font-weight:bold;font-size:20px;transition:0.3s;border-radius:0 3px 3px 0;user-select:none;background:rgba(0,0,0,0.4);}
+.next{right:0;border-radius:3px 0 0 3px;}
+.prev:hover,.next:hover{background:rgba(0,0,0,0.8);}
+.dots{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:8px;}
+.dots button{width:12px;height:12px;border-radius:50%;border:none;background:rgba(255,255,255,0.25);cursor:pointer;}
+.dots button.active{background:linear-gradient(90deg,var(--gold),#ffd166);}
+.about{max-width:980px;margin:20px auto;padding:18px;background:rgba(255,255,255,0.02);border-radius:10px;line-height:1.7;}
+.about h2{text-align:center;color:var(--gold);margin-top:0;margin-bottom:12px;font-size:18px;}
+.page-buttons{display:flex;justify-content:center;gap:10px;margin:20px 0;}
+.page-buttons button{padding:10px 18px;border:none;border-radius:6px;cursor:pointer;background:var(--card);color:var(--gold);font-weight:700;}
+.page-buttons button:hover{background:rgba(212,175,55,0.1);color:#fff;}
+footer{padding:10px;background:linear-gradient(90deg,#042b24,#063b30);border-top:2px solid rgba(212,175,55,0.08);}
+footer .footer-inner{max-width:980px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;}
+footer .footer-inner div{margin-bottom:10px;}
+footer .footer-inner strong{color:var(--gold);display:block;margin-bottom:6px;}
+footer p{margin:0;color:#dfeee6;line-height:1.4;font-size:13px;}
+footer .copyright{text-align:center;margin-top:8px;color:#cfe8df;font-size:12px;}
+@media(max-width:780px){.slide img{height:260px;}header h1{font-size:22px;}header p{font-size:12px;}footer .footer-inner{flex-direction:column;align-items:center;text-align:center;}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>NOOR AHMED FOUNDATION</h1>
+<p>JAMIA ISLAMIA GHOSIA NOORIA</p>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home">
+<div class="slideshow-container">
+  <div class="slide"><img src="ATIQURREHMAN1.jpg" alt=""></div>
+  <div class="slide"><img src="ATIQURREHMAN2.jpg" alt=""></div>
+  <div class="slide"><img src="ATIQURREHMAN3.jpg" alt=""></div>
+  <div class="slide"><img src="ATIQURREHMAN4.jpg" alt=""></div>
+  <div class="slide"><img src="ATIQURREHMAN5.jpg" alt=""></div>
+  <div class="slide"><img src="ATIQURREHMAN6.jpg" alt=""></div>
+  <a class="prev">&#10094;</a>
+  <a class="next">&#10095;</a>
+  <div class="dots"></div>
+</div>
+
+<div class="about">
+<h2>Under the management of Noor Ahmed Foundation</h2>
+<p>Jamia Islamia Ghosia Nooria, a maslak-e-Ahle Sunnat Wal Jamaat organization, proudly works under the Noor Ahmed Foundation’s management. The mission is to provide both Islamic and modern education to underprivileged students.</p>
+<p>The founder, Sheikh Al-Hadith Wal-Tafseer Mufti Muhib-ur-Rehman Muhammadi, established this Jamia to uplift the educational standards in Gulshan Ghazi, Block D, Sarhadabad Street No. 5 near Qabristan.</p>
+<p>The institute produces devoted scholars of Islam and operates entirely through the generous donations, zakat, and khairat of the Muslim community.</p>
+</div>
+
+<div class="page-buttons">
+<button onclick="showPage('page1')">Page One</button>
+<button onclick="showPage('page2')">Page Two</button>
+<button onclick="showPage('page3')">Page Three</button>
+</div>
+</section>
+
+<!-- PAGE ONE -->
+<section id="page1" class="hidden">
+<div class="slideshow-container">
+  <div class="slide"><img src="ATIQURREHMANPART1.jpg" alt=""></div>
+  <div class="slide"><img src="ATIQURREHMAN.jpg" alt=""></div>
+  <a class="prev">&#10094;</a>
+  <a class="next">&#10095;</a>
+  <div class="dots"></div>
+</div>
+
+<div class="about">
+<h2>Page One</h2>
+<p>In this picture, students are memorizing the Holy Qur’an. Each child focuses on their recitation as the teacher supervises with dedication and care.</p>
+<p>The purpose of this effort is to ensure that every student connects deeply with the Qur’an from an early age, developing discipline and love for the holy words of Allah.</p>
+</div>
+
+<div class="page-buttons">
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('page2')">Page Two</button>
+<button onclick="showPage('page3')">Page Three</button>
+</div>
+</section>
+
+<!-- PAGE TWO -->
+<section id="page2" class="hidden">
+<div class="slideshow-container">
+  <div class="slide"><img src="ATIQURREHMANPART2.jpg" alt=""></div>
+  <div class="slide"><img src="ATIQURREHMAN.jpg" alt=""></div>
+  <a class="prev">&#10094;</a>
+  <a class="next">&#10095;</a>
+  <div class="dots"></div>
+</div>
+
+<div class="about">
+<h2>Page Two</h2>
+<p>This page shows children learning Nazra Qur’an. Each student follows their teacher’s guidance while reciting the verses together in harmony.</p>
+<p>Through such sessions, students learn pronunciation, fluency, and respect for the Qur’an. It builds unity, understanding, and discipline among them.</p>
+</div>
+
+<div class="page-buttons">
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('page1')">Page One</button>
+<button onclick="showPage('page3')">Page Three</button>
+</div>
+</section>
+
+<!-- PAGE THREE -->
+<section id="page3" class="hidden">
+<div class="slideshow-container">
+  <div class="slide"><img src="Atiqurrehman099.jpg" alt=""></div>
+  <div class="slide"><img
+src="Atiqurrehman099 (4).jpg" alt=""></div>
+  <div class="slide"><img
+src="Atiqurrehman099 (5).jpg" alt=""></div>
+  <div class="slide"><img
+src="Atiqurrehman099 (6).jpg" alt=""></div>
+  <div class="slide"><img
+src="Atiqurrehman099 (7).jpg" alt=""></div>
+  <div class="slide"><img
+src="Atiqurrehman099 (8).jpg" alt=""></div>
+  <div class="slide"><img src="Atiqurrehman099 (9).jpg" alt=""></div>
+  <a class="prev">&#10094;</a>
+  <a class="next">&#10095;</a>
+  <div class="dots"></div>
+</div>
+
+<div class="about">
+<h2>18th Annual Graduation Ceremony (Dastar-e-Fazeelat)</h2>
+<p>These images showcase the 18th Dastar-e-Fazeelat ceremony held at Jamia Islamia Ghosia Nooria. Graduates received their turbans as a symbol of honor and scholarship.</p>
+<p>The event celebrated the achievements of dedicated students who completed their religious studies and are now ready to serve Islam and the community with knowledge and sincerity.</p>
+</div>
+
+<div class="page-buttons">
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('page1')">Page One</button>
+<button onclick="showPage('page2')">Page Two</button>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="footer-inner">
+<div>
+<strong>About Us</strong>
+<p>Noor Ahmed Foundation manages Jamia Islamia Ghosia Nooria to provide religious and modern education to the community.</p>
+</div>
+<div>
+<strong>Contact Us</strong>
+<p>Phone: 03111277217,03432678689<br>For contact with the administration of this Madrasa</p>
+</div>
+</div>
+<div class="copyright">© 2025 Noor Ahmed Foundation. All Rights Reserved.</div>
+</footer>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));
+  document.getElementById(id).classList.remove('hidden');
+  window.scrollTo(0,0);
+  initSlideshows();
+}
+
+function initSlideshows(){
+  document.querySelectorAll('.slideshow-container').forEach(container=>{
+    const slides=Array.from(container.querySelectorAll('.slide'));
+    const dotsContainer=container.querySelector('.dots');
+    const prev=container.querySelector('.prev');
+    const next=container.querySelector('.next');
+    if(!slides.length) return;
+    let current=0;
+    dotsContainer.innerHTML='';
+    slides.forEach((s,i)=>{
+      const dot=document.createElement('button');
+      dot.addEventListener('click',()=>showSlide(i));
+      dotsContainer.appendChild(dot);
+    });
+    const dots=Array.from(dotsContainer.children);
+    function showSlide(i){
+      slides.forEach((s,idx)=>s.style.display=(idx===i?'block':'none'));
+      dots.forEach((d,idx)=>d.classList.toggle('active',idx===i));
+      current=i;
+    }
+    function nextSlide(){showSlide((current+1)%slides.length);}
+    function prevSlide(){showSlide((current-1+slides.length)%slides.length);}
+    next.addEventListener('click',nextSlide);
+    prev.addEventListener('click',prevSlide);
+    showSlide(0);
+    setInterval(nextSlide,4000);
+  });
+}
+initSlideshows();
+</script>
+
+</body>
+</html>
